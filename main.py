@@ -1,4 +1,5 @@
-import os, sys
+import os
+import sys
 from collections import Counter, defaultdict, deque
 e = os.listdir('/input')[0]
 sys.stdout = open('/output/' + e[:-3] + '.out', 'w')
