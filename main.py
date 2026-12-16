@@ -6,7 +6,7 @@ sys.stdout = open('/output/' + e[:-3] + '.out', 'w')
 t = open('/input/' + e).read()
 for b in t.split(' ')[1:]:
         l = b.split('\n')
-        s = len(l[1]) + 1
+        s = int(l[0]) + 1
         g = '\n'.join(l[1:-1]) + '#' * s
         dist = [-1] * len(g)
         start = g.index('E')
